@@ -4,7 +4,7 @@ For more information about Globus Connect, goto [Globus documentation](https://w
 
 To install GCP:
 1. [Download software for your laptop](https://www.globus.org/globus-connect-personal)
-1. Follow the instructions for your laptop
+1. Follow the instructions for your operating system
 
 To use GCP with COSMIC<sup>2</sup>:
 1. Start GCP
